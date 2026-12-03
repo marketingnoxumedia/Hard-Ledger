@@ -230,6 +230,7 @@ import {BounceReel, DURATION_IN_FRAMES as BOUNCE_FRAMES} from './BounceReel';
 import {AckmanReel, DURATION_IN_FRAMES as ACKMAN_FRAMES} from './AckmanReel';
 import {GlutReel, DURATION_IN_FRAMES as GLUT_FRAMES} from './GlutReel';
 import {OverhangReel, DURATION_IN_FRAMES as OVERHANG_FRAMES} from './OverhangReel';
+import {EmpireReel, DURATION_IN_FRAMES as EMPIRE_FRAMES} from './EmpireReel';
 import {LightReel, DURATION_IN_FRAMES as LIGHT_FRAMES} from './LightReel';
 import {ForeverReel, DURATION_IN_FRAMES as FOREVER_FRAMES} from './ForeverReel';
 import {AskReel, DURATION_IN_FRAMES as ASK_FRAMES} from './AskReel';
@@ -2079,6 +2080,14 @@ export const RemotionRoot: React.FC = () => {
         id="OverhangReel"
         component={OverhangReel}
         durationInFrames={OVERHANG_FRAMES}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        id="EmpireReel"
+        component={EmpireReel}
+        durationInFrames={EMPIRE_FRAMES}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
