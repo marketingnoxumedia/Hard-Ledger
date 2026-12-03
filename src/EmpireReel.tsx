@@ -157,7 +157,7 @@ const SCENES: SceneDef[] = [
   // 24
   {dur: 39, kind: 'text', reveal: [2, 28], text: 'One of the|biggest issues', highlights: ['issues'], size: 48, pos: 'upperRight', media: {src: 'empire/em24_issues.mp4', type: 'video', effect: 'in'}},
   // 25
-  {dur: 65, kind: 'text', reveal: [2], text: 'is how Tesla and SpaceX', highlights: ['SpaceX'], size: 46, pos: 'lowerLeft', media: {src: 'empire/em25_shares.jpg', type: 'img', effect: 'in'}},
+  {dur: 65, kind: 'text', reveal: [2], text: 'is how Tesla and SpaceX', highlights: ['SpaceX'], size: 46, pos: 'lowerLeft', media: {src: 'empire/em25_shares.mp4', type: 'video', effect: 'in'}},
   // 26
   {dur: 60, kind: 'text', reveal: [2, 28], text: 'shares would|be exchanged.', highlights: ['exchanged.'], size: 50, pos: 'left', media: {src: 'empire/em26_exchanged.mp4', type: 'video', effect: 'in'}},
   // 27
