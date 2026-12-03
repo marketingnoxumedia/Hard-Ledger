@@ -107,120 +107,120 @@ type SceneDef = {
 // ---------------------------------------------------------------------------
 const SCENES: SceneDef[] = [
   // 0 HOOK
-  {dur: 62, kind: 'hook', reveal: [3, 40], text: 'Elon Musk could|be preparing', kicker: 'The empire', highlights: ['Musk'], size: 52, media: {src: 'empire/em00_musk.mp4', type: 'video', effect: 'in'}},
+  {dur: 56, kind: 'hook', reveal: [3, 40], text: 'Elon Musk could|be preparing', kicker: 'The empire', highlights: ['Musk'], size: 52, media: {src: 'empire/em00_musk.mp4', type: 'video', effect: 'in'}},
   // 1
-  {dur: 64, kind: 'text', reveal: [2, 28], text: 'his biggest|business move yet.', highlights: ['biggest'], size: 48, pos: 'upperRight', media: {src: 'empire/em01_biggest.jpg', type: 'img', effect: 'in'}},
+  {dur: 59, kind: 'text', reveal: [2, 28], text: 'his biggest|business move yet.', highlights: ['biggest'], size: 48, pos: 'upperRight', media: {src: 'empire/em01_biggest.jpg', type: 'img', effect: 'in'}},
   // 2
-  {dur: 97, kind: 'text', reveal: [2, 28], text: 'Tesla and SpaceX|are reportedly racing', highlights: ['SpaceX'], size: 44, pos: 'left', media: {src: 'empire/em02_merge1.mp4', type: 'video', effect: 'in'}},
+  {dur: 87, kind: 'text', reveal: [2, 28], text: 'Tesla and SpaceX|are reportedly racing', highlights: ['SpaceX'], size: 44, pos: 'left', media: {src: 'empire/em02_merge1.mp4', type: 'video', effect: 'in'}},
   // 3
-  {dur: 44, kind: 'text', reveal: [2, 28], text: 'to reach a|merger agreement', highlights: ['merger'], size: 48, pos: 'lowerRight', media: {src: 'empire/em03_agreement.mp4', type: 'video', effect: 'in'}},
+  {dur: 41, kind: 'text', reveal: [2, 28], text: 'to reach a|merger agreement', highlights: ['merger'], size: 48, pos: 'lowerRight', media: {src: 'empire/em03_agreement.mp4', type: 'video', effect: 'in'}},
   // 4
-  {dur: 31, kind: 'text', reveal: [2], text: 'before Christmas.', highlights: ['Christmas.'], size: 52, pos: 'upperLeft', media: {src: 'empire/em04_christmas.mp4', type: 'video', effect: 'in'}},
+  {dur: 28, kind: 'text', reveal: [2], text: 'before Christmas.', highlights: ['Christmas.'], size: 52, pos: 'upperLeft', media: {src: 'empire/em04_christmas.mp4', type: 'video', effect: 'in'}},
   // 5
-  {dur: 27, kind: 'text', reveal: [2], text: 'If it happens,', highlights: ['happens,'], size: 52, pos: 'right', media: {src: 'empire/em05_happens.mp4', type: 'video', effect: 'in'}},
+  {dur: 26, kind: 'text', reveal: [2], text: 'If it happens,', highlights: ['happens,'], size: 52, pos: 'right', media: {src: 'empire/em05_happens.mp4', type: 'video', effect: 'in'}},
   // 6
-  {dur: 52, kind: 'text', reveal: [2, 28], text: 'two of the world’s|most ambitious', highlights: ['ambitious'], size: 44, pos: 'lower', media: {src: 'empire/em06_ambitious.mp4', type: 'video', effect: 'in'}},
+  {dur: 46, kind: 'text', reveal: [2, 28], text: 'two of the world’s|most ambitious', highlights: ['ambitious'], size: 44, pos: 'lower', media: {src: 'empire/em06_ambitious.mp4', type: 'video', effect: 'in'}},
   // 7
-  {dur: 32, kind: 'text', reveal: [2], text: 'technology companies', highlights: ['technology'], size: 52, pos: 'lowerLeft', media: {src: 'empire/em07_tech.mp4', type: 'video', effect: 'in'}},
+  {dur: 29, kind: 'text', reveal: [2], text: 'technology companies', highlights: ['technology'], size: 52, pos: 'lowerLeft', media: {src: 'empire/em07_tech.mp4', type: 'video', effect: 'in'}},
   // 8
-  {dur: 67, kind: 'text', reveal: [2, 28], text: 'could become|one corporate giant', highlights: ['giant'], size: 48, pos: 'upperRight', media: {src: 'empire/em08_giant.mp4', type: 'video', effect: 'in'}},
+  {dur: 61, kind: 'text', reveal: [2, 28], text: 'could become|one corporate giant', highlights: ['giant'], size: 48, pos: 'upperRight', media: {src: 'empire/em08_giant.mp4', type: 'video', effect: 'in'}},
   // 9
-  {dur: 42, kind: 'text', reveal: [2], text: 'worth an estimated', highlights: ['worth'], size: 52, pos: 'left', media: {src: 'empire/em09_worth.mp4', type: 'video', effect: 'in'}},
+  {dur: 38, kind: 'text', reveal: [2], text: 'worth an estimated', highlights: ['worth'], size: 52, pos: 'left', media: {src: 'empire/em09_worth.mp4', type: 'video', effect: 'in'}},
   // 10 CARD
-  {dur: 77, kind: 'stat', stat: {pre: 'ESTIMATED', prefix: '$', value: 3.5, decimals: 1, suffix: 'T'}, media: {src: 'empire/em10_card35t.mp4', type: 'video', effect: 'in'}},
+  {dur: 70, kind: 'stat', stat: {pre: 'ESTIMATED', prefix: '$', value: 3.5, decimals: 1, suffix: 'T'}, media: {src: 'empire/em10_card35t.mp4', type: 'video', effect: 'in'}},
   // 11 FOLLOW
-  {dur: 38, kind: 'text', reveal: [2], text: 'Follow for more stories', highlights: ['Follow'], size: 50, pos: 'right', media: {src: 'empire/em11_follow.mp4', type: 'video', effect: 'in'}},
+  {dur: 34, kind: 'text', reveal: [2], text: 'Follow for more stories', highlights: ['Follow'], size: 50, pos: 'right', media: {src: 'empire/em11_follow.mp4', type: 'video', effect: 'in'}},
   // 12
-  {dur: 44, kind: 'text', reveal: [2], text: 'about the biggest moves', highlights: ['biggest'], size: 50, pos: 'upperLeft', media: {src: 'empire/em12_moves.mp4', type: 'video', effect: 'in'}},
+  {dur: 41, kind: 'text', reveal: [2], text: 'about the biggest moves', highlights: ['biggest'], size: 50, pos: 'upperLeft', media: {src: 'empire/em12_moves.mp4', type: 'video', effect: 'in'}},
   // 13
-  {dur: 69, kind: 'text', reveal: [2, 28], text: 'in technology|and business.', highlights: ['technology'], size: 50, pos: 'lowerRight', media: {src: 'empire/em13_techbiz.mp4', type: 'video', effect: 'in'}},
+  {dur: 63, kind: 'text', reveal: [2, 28], text: 'in technology|and business.', highlights: ['technology'], size: 50, pos: 'lowerRight', media: {src: 'empire/em13_techbiz.mp4', type: 'video', effect: 'in'}},
   // 14
-  {dur: 39, kind: 'text', reveal: [2], text: 'According to reports,', highlights: ['reports,'], size: 52, pos: 'upper', media: {src: 'empire/em14_reports.jpg', type: 'img', effect: 'in'}},
+  {dur: 35, kind: 'text', reveal: [2], text: 'According to reports,', highlights: ['reports,'], size: 52, pos: 'upper', media: {src: 'empire/em14_reports.jpg', type: 'img', effect: 'in'}},
   // 15
-  {dur: 67, kind: 'text', reveal: [2, 28], text: 'Tesla and SpaceX|are in', highlights: ['Tesla'], size: 48, pos: 'left', media: {src: 'empire/em15_tesla_spacex.mp4', type: 'video', effect: 'in'}},
+  {dur: 60, kind: 'text', reveal: [2, 28], text: 'Tesla and SpaceX|are in', highlights: ['Tesla'], size: 48, pos: 'left', media: {src: 'empire/em15_tesla_spacex.mp4', type: 'video', effect: 'in'}},
   // 16
-  {dur: 107, kind: 'text', reveal: [2, 28], text: 'intense negotiations|over an all-stock merger,', highlights: ['negotiations'], size: 44, pos: 'right', media: {src: 'empire/em16_negotiations.mp4', type: 'video', effect: 'in'}},
+  {dur: 98, kind: 'text', reveal: [2, 28], text: 'intense negotiations|over an all-stock merger,', highlights: ['negotiations'], size: 44, pos: 'right', media: {src: 'empire/em16_negotiations.mp4', type: 'video', effect: 'in'}},
   // 17
-  {dur: 69, kind: 'text', reveal: [2, 28], text: 'potentially bringing|electric vehicles,', highlights: ['electric'], size: 50, pos: 'lowerLeft', media: {src: 'empire/em17_ev.mp4', type: 'video', effect: 'in'}},
+  {dur: 63, kind: 'text', reveal: [2, 28], text: 'potentially bringing|electric vehicles,', highlights: ['electric'], size: 50, pos: 'lowerLeft', media: {src: 'empire/em17_ev.mp4', type: 'video', effect: 'in'}},
   // 18
-  {dur: 46, kind: 'text', reveal: [2], text: 'rockets, satellites,', highlights: ['rockets,'], size: 52, pos: 'upperRight', media: {src: 'empire/em18_rockets.mp4', type: 'video', effect: 'in'}},
+  {dur: 41, kind: 'text', reveal: [2], text: 'rockets, satellites,', highlights: ['rockets,'], size: 52, pos: 'upperRight', media: {src: 'empire/em18_rockets.mp4', type: 'video', effect: 'in'}},
   // 19
-  {dur: 80, kind: 'text', reveal: [2, 28], text: 'robotics, and|artificial intelligence', highlights: ['intelligence'], size: 50, pos: 'left', media: {src: 'empire/em19_ai.mp4', type: 'video', effect: 'in'}},
+  {dur: 73, kind: 'text', reveal: [2, 28], text: 'robotics, and|artificial intelligence', highlights: ['intelligence'], size: 50, pos: 'left', media: {src: 'empire/em19_ai.mp4', type: 'video', effect: 'in'}},
   // 20
-  {dur: 54, kind: 'text', reveal: [2, 28], text: 'under one|corporate roof.', highlights: ['roof.'], size: 50, pos: 'lowerRight', media: {src: 'empire/em20_roof.mp4', type: 'video', effect: 'in'}},
+  {dur: 49, kind: 'text', reveal: [2, 28], text: 'under one|corporate roof.', highlights: ['roof.'], size: 50, pos: 'lowerRight', media: {src: 'empire/em20_roof.mp4', type: 'video', effect: 'in'}},
   // 21
-  {dur: 42, kind: 'text', reveal: [2], text: 'Both companies have formed', highlights: ['Both'], size: 50, pos: 'upperLeft', media: {src: 'empire/em21_committees.mp4', type: 'video', effect: 'in'}},
+  {dur: 38, kind: 'text', reveal: [2], text: 'Both companies have formed', highlights: ['Both'], size: 50, pos: 'upperLeft', media: {src: 'empire/em21_committees.mp4', type: 'video', effect: 'in'}},
   // 22
-  {dur: 73, kind: 'text', reveal: [2, 28], text: 'special committees|of independent directors', highlights: ['independent'], size: 48, pos: 'right', media: {src: 'empire/em22_directors.mp4', type: 'video', effect: 'in'}},
+  {dur: 66, kind: 'text', reveal: [2, 28], text: 'special committees|of independent directors', highlights: ['independent'], size: 48, pos: 'right', media: {src: 'empire/em22_directors.mp4', type: 'video', effect: 'in'}},
   // 23
-  {dur: 44, kind: 'text', reveal: [2], text: 'to negotiate the deal.', highlights: ['negotiate'], size: 50, pos: 'lower', media: {src: 'empire/em23_deal.mp4', type: 'video', effect: 'in'}},
+  {dur: 41, kind: 'text', reveal: [2], text: 'to negotiate the deal.', highlights: ['negotiate'], size: 50, pos: 'lower', media: {src: 'empire/em23_deal.mp4', type: 'video', effect: 'in'}},
   // 24
-  {dur: 39, kind: 'text', reveal: [2, 28], text: 'One of the|biggest issues', highlights: ['issues'], size: 48, pos: 'upperRight', media: {src: 'empire/em24_issues.mp4', type: 'video', effect: 'in'}},
+  {dur: 36, kind: 'text', reveal: [2, 28], text: 'One of the|biggest issues', highlights: ['issues'], size: 48, pos: 'upperRight', media: {src: 'empire/em24_issues.mp4', type: 'video', effect: 'in'}},
   // 25
-  {dur: 65, kind: 'text', reveal: [2], text: 'is how Tesla and SpaceX', highlights: ['SpaceX'], size: 46, pos: 'lowerLeft', media: {src: 'empire/em25_shares.mp4', type: 'video', effect: 'in'}},
+  {dur: 58, kind: 'text', reveal: [2], text: 'is how Tesla and SpaceX', highlights: ['SpaceX'], size: 46, pos: 'lowerLeft', media: {src: 'empire/em25_shares.mp4', type: 'video', effect: 'in'}},
   // 26
-  {dur: 60, kind: 'text', reveal: [2, 28], text: 'shares would|be exchanged.', highlights: ['exchanged.'], size: 50, pos: 'left', media: {src: 'empire/em26_exchanged.mp4', type: 'video', effect: 'in'}},
+  {dur: 55, kind: 'text', reveal: [2, 28], text: 'shares would|be exchanged.', highlights: ['exchanged.'], size: 50, pos: 'left', media: {src: 'empire/em26_exchanged.mp4', type: 'video', effect: 'in'}},
   // 27
-  {dur: 35, kind: 'text', reveal: [2], text: 'The potential combination', highlights: ['combination'], size: 52, pos: 'right', media: {src: 'empire/em27_combination.mp4', type: 'video', effect: 'in'}},
+  {dur: 32, kind: 'text', reveal: [2], text: 'The potential combination', highlights: ['combination'], size: 52, pos: 'right', media: {src: 'empire/em27_combination.mp4', type: 'video', effect: 'in'}},
   // 28
-  {dur: 61, kind: 'text', reveal: [2, 28], text: 'could connect|Tesla’s vehicles,', highlights: ['vehicles,'], size: 50, pos: 'lowerRight', media: {src: 'empire/em28_vehicles.mp4', type: 'video', effect: 'in'}},
+  {dur: 55, kind: 'text', reveal: [2, 28], text: 'could connect|Tesla’s vehicles,', highlights: ['vehicles,'], size: 50, pos: 'lowerRight', media: {src: 'empire/em28_vehicles.mp4', type: 'video', effect: 'in'}},
   // 29
-  {dur: 80, kind: 'text', reveal: [2], text: 'batteries, and robotics', highlights: ['robotics'], size: 52, pos: 'upperLeft', media: {src: 'empire/em29_batteries.mp4', type: 'video', effect: 'in'}},
+  {dur: 73, kind: 'text', reveal: [2], text: 'batteries, and robotics', highlights: ['robotics'], size: 52, pos: 'upperLeft', media: {src: 'empire/em29_batteries.mp4', type: 'video', effect: 'in'}},
   // 30
-  {dur: 34, kind: 'text', reveal: [2, 28], text: 'with SpaceX’s|Starlink network,', highlights: ['Starlink'], size: 50, pos: 'right', media: {src: 'empire/em30_starlink.mp4', type: 'video', effect: 'in'}},
+  {dur: 31, kind: 'text', reveal: [2, 28], text: 'with SpaceX’s|Starlink network,', highlights: ['Starlink'], size: 50, pos: 'right', media: {src: 'empire/em30_starlink.mp4', type: 'video', effect: 'in'}},
   // 31
-  {dur: 30, kind: 'text', reveal: [2], text: 'launch systems,', highlights: ['launch'], size: 52, pos: 'upperRight', media: {src: 'empire/em31_launch.mp4', type: 'video', effect: 'in'}},
+  {dur: 27, kind: 'text', reveal: [2], text: 'launch systems,', highlights: ['launch'], size: 52, pos: 'upperRight', media: {src: 'empire/em31_launch.mp4', type: 'video', effect: 'in'}},
   // 32
-  {dur: 86, kind: 'text', reveal: [2, 28], text: 'and growing|AI infrastructure ambitions.', highlights: ['AI'], size: 48, pos: 'left', media: {src: 'empire/em32_aiinfra.mp4', type: 'video', effect: 'in'}},
+  {dur: 78, kind: 'text', reveal: [2, 28], text: 'and growing|AI infrastructure ambitions.', highlights: ['AI'], size: 48, pos: 'left', media: {src: 'empire/em32_aiinfra.mp4', type: 'video', effect: 'in'}},
   // 33
-  {dur: 69, kind: 'text', reveal: [2, 28], text: 'But this wouldn’t|simply be', highlights: ['simply'], size: 48, pos: 'lowerLeft', media: {src: 'empire/em33_notsimple.mp4', type: 'video', effect: 'in'}},
+  {dur: 61, kind: 'text', reveal: [2, 28], text: 'But this wouldn’t|simply be', highlights: ['simply'], size: 48, pos: 'lowerLeft', media: {src: 'empire/em33_notsimple.mp4', type: 'video', effect: 'in'}},
   // 34
-  {dur: 27, kind: 'text', reveal: [2], text: 'a business merger.', highlights: ['merger.'], size: 52, pos: 'upper', media: {src: 'empire/em34_merger2.mp4', type: 'video', effect: 'in'}},
+  {dur: 26, kind: 'text', reveal: [2], text: 'a business merger.', highlights: ['merger.'], size: 52, pos: 'upper', media: {src: 'empire/em34_merger2.mp4', type: 'video', effect: 'in'}},
   // 35
-  {dur: 54, kind: 'text', reveal: [2, 28], text: 'It could create|one of the largest', highlights: ['largest'], size: 44, pos: 'right', media: {src: 'empire/em35_largest.mp4', type: 'video', effect: 'in'}},
+  {dur: 50, kind: 'text', reveal: [2, 28], text: 'It could create|one of the largest', highlights: ['largest'], size: 44, pos: 'right', media: {src: 'empire/em35_largest.mp4', type: 'video', effect: 'in'}},
   // 36
-  {dur: 67, kind: 'text', reveal: [2, 28], text: 'corporate combinations|in history,', highlights: ['history,'], size: 50, pos: 'lowerRight', media: {src: 'empire/em36_history.mp4', type: 'video', effect: 'in'}},
+  {dur: 60, kind: 'text', reveal: [2, 28], text: 'corporate combinations|in history,', highlights: ['history,'], size: 50, pos: 'lowerRight', media: {src: 'empire/em36_history.mp4', type: 'video', effect: 'in'}},
   // 37
-  {dur: 87, kind: 'text', reveal: [2, 28], text: 'with major implications|for investors,', highlights: ['implications'], size: 48, pos: 'upperLeft', media: {src: 'empire/em37_investors.mp4', type: 'video', effect: 'in'}},
+  {dur: 79, kind: 'text', reveal: [2, 28], text: 'with major implications|for investors,', highlights: ['implications'], size: 48, pos: 'upperLeft', media: {src: 'empire/em37_investors.mp4', type: 'video', effect: 'in'}},
   // 38
-  {dur: 73, kind: 'text', reveal: [2, 28], text: 'technology, and|global competition.', highlights: ['competition.'], size: 50, pos: 'left', media: {src: 'empire/em38_competition.mp4', type: 'video', effect: 'in'}},
+  {dur: 67, kind: 'text', reveal: [2, 28], text: 'technology, and|global competition.', highlights: ['competition.'], size: 50, pos: 'left', media: {src: 'empire/em38_competition.mp4', type: 'video', effect: 'in'}},
   // 39 RED
-  {dur: 72, kind: 'impact', redBg: true, text: 'There are|serious obstacles.'},
+  {dur: 66, kind: 'impact', redBg: true, text: 'There are|serious obstacles.'},
   // 40
-  {dur: 86, kind: 'text', reveal: [2, 28], text: 'SpaceX has|U.S. defense contracts,', highlights: ['defense'], size: 48, pos: 'lowerRight', media: {src: 'empire/em39_defense.mp4', type: 'video', effect: 'in'}},
+  {dur: 77, kind: 'text', reveal: [2, 28], text: 'SpaceX has|U.S. defense contracts,', highlights: ['defense'], size: 48, pos: 'lowerRight', media: {src: 'empire/em39_defense.mp4', type: 'video', effect: 'in'}},
   // 41
-  {dur: 71, kind: 'text', reveal: [2, 28], text: 'while Tesla has|major operations', highlights: ['Tesla'], size: 48, pos: 'upperRight', media: {src: 'empire/em40_china_ops.mp4', type: 'video', effect: 'in'}},
+  {dur: 63, kind: 'text', reveal: [2, 28], text: 'while Tesla has|major operations', highlights: ['Tesla'], size: 48, pos: 'upperRight', media: {src: 'empire/em40_china_ops.mp4', type: 'video', effect: 'in'}},
   // 42
   {dur: 26, kind: 'text', reveal: [2], text: 'in China.', highlights: ['China.'], size: 52, pos: 'right', media: {src: 'empire/em41_china.mp4', type: 'video', effect: 'in'}},
   // 43
-  {dur: 42, kind: 'text', reveal: [2], text: 'Regulators and shareholders', highlights: ['Regulators'], size: 52, pos: 'lowerLeft', media: {src: 'empire/em42_regulators.mp4', type: 'video', effect: 'in'}},
+  {dur: 38, kind: 'text', reveal: [2], text: 'Regulators and shareholders', highlights: ['Regulators'], size: 52, pos: 'lowerLeft', media: {src: 'empire/em42_regulators.mp4', type: 'video', effect: 'in'}},
   // 44
-  {dur: 83, kind: 'text', reveal: [2, 28], text: 'would need to|scrutinize the deal.', highlights: ['scrutinize'], size: 44, pos: 'left', media: {src: 'empire/em43_scrutinize.mp4', type: 'video', effect: 'in'}},
+  {dur: 75, kind: 'text', reveal: [2, 28], text: 'would need to|scrutinize the deal.', highlights: ['scrutinize'], size: 44, pos: 'left', media: {src: 'empire/em43_scrutinize.mp4', type: 'video', effect: 'in'}},
   // 45
-  {dur: 58, kind: 'text', reveal: [2, 28], text: 'And Musk’s control|over both companies', highlights: ['control'], size: 44, pos: 'upperRight', media: {src: 'empire/em44_control.mp4', type: 'video', effect: 'in'}},
+  {dur: 53, kind: 'text', reveal: [2, 28], text: 'And Musk’s control|over both companies', highlights: ['control'], size: 44, pos: 'upperRight', media: {src: 'empire/em44_control.mp4', type: 'video', effect: 'in'}},
   // 46
-  {dur: 83, kind: 'text', reveal: [2, 28], text: 'raises questions about|conflicts of interest.', highlights: ['conflicts'], size: 44, pos: 'lower', media: {src: 'empire/em45_conflicts.mp4', type: 'video', effect: 'in'}},
+  {dur: 76, kind: 'text', reveal: [2, 28], text: 'raises questions about|conflicts of interest.', highlights: ['conflicts'], size: 44, pos: 'lower', media: {src: 'empire/em45_conflicts.mp4', type: 'video', effect: 'in'}},
   // 47
-  {dur: 46, kind: 'text', reveal: [2], text: 'So is Musk building', highlights: ['Musk'], size: 50, pos: 'right', media: {src: 'empire/em46_empire1.jpg', type: 'img', effect: 'in'}},
+  {dur: 41, kind: 'text', reveal: [2], text: 'So is Musk building', highlights: ['Musk'], size: 50, pos: 'right', media: {src: 'empire/em46_empire1.jpg', type: 'img', effect: 'in'}},
   // 48
-  {dur: 59, kind: 'text', reveal: [2, 28], text: 'the ultimate|technology empire,', highlights: ['empire,'], size: 50, pos: 'upperLeft', media: {src: 'empire/em47_empire2.mp4', type: 'video', effect: 'in'}},
+  {dur: 54, kind: 'text', reveal: [2, 28], text: 'the ultimate|technology empire,', highlights: ['empire,'], size: 50, pos: 'upperLeft', media: {src: 'empire/em47_empire2.mp4', type: 'video', effect: 'in'}},
   // 49
-  {dur: 61, kind: 'text', reveal: [2, 28], text: 'or combining|too many businesses', highlights: ['combining'], size: 48, pos: 'lowerRight', media: {src: 'empire/em48_toomany.mp4', type: 'video', effect: 'in'}},
+  {dur: 55, kind: 'text', reveal: [2, 28], text: 'or combining|too many businesses', highlights: ['combining'], size: 48, pos: 'lowerRight', media: {src: 'empire/em48_toomany.mp4', type: 'video', effect: 'in'}},
   // 50
-  {dur: 30, kind: 'text', reveal: [2], text: 'under one roof?', highlights: ['roof?'], size: 52, pos: 'left', media: {src: 'empire/em49_roof2.mp4', type: 'video', effect: 'in'}},
+  {dur: 28, kind: 'text', reveal: [2], text: 'under one roof?', highlights: ['roof?'], size: 52, pos: 'left', media: {src: 'empire/em49_roof2.mp4', type: 'video', effect: 'in'}},
   // 51
-  {dur: 53, kind: 'text', reveal: [2, 28], text: 'Would you invest|in a company', highlights: ['invest'], size: 44, pos: 'right', media: {src: 'empire/em50_invest.mp4', type: 'video', effect: 'in'}},
+  {dur: 48, kind: 'text', reveal: [2, 28], text: 'Would you invest|in a company', highlights: ['invest'], size: 44, pos: 'right', media: {src: 'empire/em50_invest.mp4', type: 'video', effect: 'in'}},
   // 52 CTA
-  {dur: 64, kind: 'text', reveal: [2, 28], enter: 'zoom', text: 'that owns both|Tesla and SpaceX?', highlights: ['SpaceX?'], size: 46, media: {src: 'empire/em51_cta.mp4', type: 'video', effect: 'in'}},
+  {dur: 58, kind: 'text', reveal: [2, 28], enter: 'zoom', text: 'that owns both|Tesla and SpaceX?', highlights: ['SpaceX?'], size: 46, media: {src: 'empire/em51_cta.mp4', type: 'video', effect: 'in'}},
 ];
 
 
 type SfxCue = {at: number; src: string; vol: number};
 const SFX: SfxCue[] = [
   {at: 0, src: 'media/sfx_impact.mp3', vol: 0.5},
-  {at: 518, src: 'media/sfx_impact.mp3', vol: 0.46},
-  {at: 2234, src: 'media/sfx_impact.mp3', vol: 0.55},
-  {at: 3004, src: 'media/sfx_whoosh.mp3', vol: 0.4},
+  {at: 471, src: 'media/sfx_impact.mp3', vol: 0.46},
+  {at: 2031, src: 'media/sfx_impact.mp3', vol: 0.55},
+  {at: 2731, src: 'media/sfx_whoosh.mp3', vol: 0.4},
 ];
 
 const STARTS: number[] = (() => {
